@@ -18,9 +18,11 @@ in work
 
 # Steps to Reproduce
 
-1.
-2.
-3.
+1. Go to party event building, preferably next to a wall or any other object with similar hitboxes
+2. Change worlds to open world
+3. Change world to lobby
+4. While in loading screen cause any kind of lag that will make loading longer but do not freeze the game
+5. Rarely but if done right most models should not load in time causing the player to phase through an object or floor
 
 # Actual Result
 # Expected Result
