@@ -31,6 +31,8 @@ An additional instance of stutter occurred during knockback. I could not reprodu
 
 ## Video index
 
+https://github.com/user-attachments/assets/7bd15766-cd1c-4982-97b1-8ae5d6fbc4e8
+
 The timestamps below were supplied by the tester. The source video is not bundled and has not been independently reviewed for this draft.
 
 | Timestamp | Finding |
@@ -41,6 +43,9 @@ The timestamps below were supplied by the tester. The source video is not bundle
 | 00:41–00:51 | BFS-04: Leaving the queue removes the visibility dye from the hotbar |
 | 01:13–01:33 | BFS-06: The practice bot appears to hit through walls |
 | 01:34–02:19 | BFS-07: The practice bot stops on some elevation and partial-block interactions |
+Additional Video with later found bug - Items that are normally usuable didn't work
+
+https://github.com/user-attachments/assets/85e29463-87ad-4c5a-89aa-b5228d2b8455
 
 ## Ticket evidence
 
