@@ -4,8 +4,7 @@ This project documents a focused exploratory testing session of **BABBDI**. The 
 
 ## Why this game?
 
-Game was suggested by AI as I didn't wanted to test games that I know very well and testing indie game has higher possibilities to find bugs quicker. Tho in this type of games, bugs often become a "feature" especially for speedruners.
-That being said, I have never heard of the game before, I didn't see any video or image of the gameplay before playing it by myself and all bugs written out here are found by myself. Seeing how easly I managed to get those bugs I expected them to be popular/well-known already.
+I have never heard of the game before, I didn't see any video or image of the gameplay before playing it by myself thats why I decided to try it for testing also all bugs written out here are found by myself. Seeing how easly I managed to get those bugs I expected them to be popular/well-known already.
 
 ## Test Overview
 
