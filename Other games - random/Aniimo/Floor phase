@@ -1,16 +1,9 @@
 Falling through floor in specific area on long loading screen
-## Bug-001 Low-end PC or simply lags can cause player to fall under the map during teleportation
+# ANIIMO-001: Player can fall through the floor after returning to the lobby
 
-| Field | Value |
-| --- | --- |
-| Status | Confirmed |
-| Severity | Medium |
-| Priority | Medium |
-| Reproducibility | ???% |
+**Reproducibility:** Intermittent; frequency not measured.  
+**Environment:** [PC test setup](../Environment%2013.10.26%20-%20UPD.md)
 
-# Environment 
-
-[Up to Date](Other games - random/Environment 13.10.26 - UPD.md)
 
 # Preconditions
 
@@ -24,8 +17,14 @@ Falling through floor in specific area on long loading screen
 4. While in loading screen cause any kind of lag that will make loading longer but do not freeze the game
 5. Rarely but if done right most models should not load in time causing the player to phase through an object or floor
 
-# Actual Result
-# Expected Result
+## Actual result
+After returning to the lobby, the player can fall through the floor when loading takes longer than usual.
+
+## Expected result
+The player should spawn on solid ground after returning to the lobby, even if loading takes longer than usual.
+
+## Notes
+The issue was observed after switching from the party event area to the open world and then back to the lobby. The root cause was not verified.
 
 # Evidence
 <img width="1920" height="1080" alt="imag4e" src="https://github.com/user-attachments/assets/32f095e3-2e55-42a5-aeb9-34bebc5e87cc" />
