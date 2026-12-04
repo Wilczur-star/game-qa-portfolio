@@ -12,6 +12,7 @@ This portfolio contains work based on hands-on testing and troubleshooting. It d
 | --- | --- | --- |
 | [BABBDI QA Test](BABBDI-QA-Test/README.md) | Exploratory manual testing of an indie game | Test plan, executed checklist, session report, 6 confirmed bug reports, and 1 visual observation |
 | [Modpack Troubleshooting](Modpack-Troubleshooting/Case-Study.md) | Systematic investigation of modded-game issues | Reproduction, log analysis, issue isolation, fixes, retesting, and regression checks |
+| [Minecraft QA](Other%20games%20-%20random/Minecraft/README.md) | Exploratory testing of a multiplayer Duels mode | Visibility controls, queue flow, lobby observations, and documented staff feedback |
 
 ## QA Skills Demonstrated
 
