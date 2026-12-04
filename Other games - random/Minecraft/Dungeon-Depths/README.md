@@ -29,7 +29,7 @@ Dungeon Depths is a dungeon-crawler mod with solo and co-op runs, class tutorial
 - **Suggested acceptance checks:** Use an active target to verify the aggro change, and let the player take controlled damage without automatic recovery masking the heal. Reset health and cooldowns between stages.
 - **Disposition:** Observed tutorial design issue; the revised scenarios are proposed checks, not verified fixes.
 
-## DD-03: Pharaoh sarcophagus animation review
+## DD-VIS-01: Pharaoh sarcophagus animation review
 
 - I accepted the V3 model geometry separately from its motion. In the animation preview, I flagged arms clipping through one another or the torso, an exit that slid instead of stepping, glowing lid eyes that should go dark when the lid is forced open, and a lid that should settle flat shortly after landing on its side.
 - I reviewed a later preview and moved on to the next animation work. This was an **asset-level review**, not confirmation that the ritual was integrated, stable in co-op, or balanced in Minecraft.
@@ -45,7 +45,7 @@ Dungeon Depths is a dungeon-crawler mod with solo and co-op runs, class tutorial
 - **Disposition:** Review of the submitted JAR identified an older model and animation system. The 0.9.52-alpha source package included an updated asset and renderer. Follow-up feedback was tentative; I do not claim a full pass of the boss fight or arena mechanics.
 - **What to verify:** Test the packaged JAR, not just the standalone model. Compare against the approved asset, then check flame animation, movement and the arena mechanics in game.
 
-![Forge Lord in the installed 0.9.51-alpha build](evidence/forge-lord-0.9.51.png)
+![Forge Lord in the installed 0.9.51-alpha build](evidence/forge-gameplay-before.jpg)
 
 *Original in-game capture from the test report. A still frame establishes which model was displayed, not how it moved.*
 
